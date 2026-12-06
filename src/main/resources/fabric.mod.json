@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "glowhand",
+  "version": "1.0.0",
+  "name": "Glow Hand",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["ru.glowhand.GlowHandMod"]
+  },
+  "mixins": ["glowhand.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.6",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
